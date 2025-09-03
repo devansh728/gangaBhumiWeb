@@ -1,0 +1,55 @@
+/* src/pages/ResourcesPage.css */
+.resources-section {
+    max-width: 900px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.intro-text {
+    text-align: center;
+    font-size: 1rem;
+    color: #4a5568;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.resources-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.resource-card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: block;
+    border-left: 5px solid #4299e1;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.resource-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.resource-description {
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+@media (max-width: 768px) {
+    .resources-section {
+        padding: 0 1rem;
+    }
+    .resources-list {
+        grid-template-columns: 1fr;
+    }
+}

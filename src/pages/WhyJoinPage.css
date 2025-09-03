@@ -1,0 +1,55 @@
+/* src/pages/WhyJoinPage.css */
+.why-join-section {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    color: #4a5568;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.benefit-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(92, 64, 51, 0.1);
+}
+
+.benefit-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #5C4033;
+    margin-bottom: 0.5rem;
+}
+
+.benefit-card p {
+    font-size: 1rem;
+    color: #7B5C40;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .why-join-section {
+        padding: 0 1rem;
+    }
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+}

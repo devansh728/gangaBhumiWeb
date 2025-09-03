@@ -1,0 +1,406 @@
+/* src/pages/HomePage.css */
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(92, 64, 51, 0.4), rgba(92, 64, 51, 0.4)), url('https://images.unsplash.com/photo-1596791656828-56d781b0a88b?fit=crop&q=80&w=1740') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.cta-button {
+    background-color: #FFAB40; /* Vibrant orange button */
+    color: #5C4033; /* Dark brown text */
+    padding: 0.75rem 2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #FF9800; /* Darker orange on hover */
+    transform: translateY(-2px);
+}
+
+.about-section, .events-section, .gallery-section, .contact-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.about-section h2, .events-section h2, .gallery-section h2, .contact-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #5C4033;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.event-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(92, 64, 51, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(92, 64, 51, 0.1);
+}
+
+.event-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.event-card p {
+    color: #7B5C40;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+/* src/pages/HomePage.css */
+/* Styles from your previous HomePage.css are still valid. Add these new styles to the file. */
+
+/* Welcome Section */
+.welcome-section {
+    background-color: #fcf8e8;
+    padding: 4rem 2rem;
+}
+
+.welcome-content-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .welcome-content-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.welcome-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.1);
+}
+
+.welcome-text h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #5C4033;
+}
+
+.welcome-text p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #7B5C40;
+}
+
+/* Featured Events Section */
+.featured-events-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.featured-events-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #5C4033;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background-color: #fef9f0;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.testimonials-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #5C4033;
+}
+
+.testimonials-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.testimonial-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-left: 5px solid #FFAB40;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.05);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-card p {
+    font-style: italic;
+    color: #7B5C40;
+    margin-bottom: 1rem;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: #5C4033;
+}
+
+/* Meet the Team Section */
+.team-teaser-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.team-teaser-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #5C4033;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
+.team-member-card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.05);
+    text-align: center;
+}
+
+.team-member-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #FFAB40;
+}
+
+.team-member-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #5C4033;
+}
+
+.team-member-card p {
+    color: #7B5C40;
+}
+
+/* src/pages/HomePage.css */
+
+/* Add these new sections to your existing HomePage.css file */
+
+/* Thematic Importance Section */
+.thematic-importance-section {
+    background-color: #fef5e8;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.thematic-importance-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #5C4033;
+    margin-bottom: 1rem;
+}
+
+.thematic-importance-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #7B5C40;
+}
+
+/* Festivals Section */
+.festivals-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.festivals-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #5C4033;
+    margin-bottom: 2rem;
+}
+
+.festivals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.festival-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    text-align: center;
+}
+
+.festival-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(92, 64, 51, 0.1);
+}
+
+.festival-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.festival-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+    color: #5C4033;
+}
+
+.festival-card p {
+    font-size: 0.9rem;
+    color: #7B5C40;
+    padding: 0 1rem 1.5rem;
+}
+
+/* Spiritual Section */
+.spiritual-section {
+    background-color: #fefaf0;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.spiritual-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #5C4033;
+    margin-bottom: 2rem;
+}
+
+.spiritual-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.spiritual-quote {
+    background-color: #fff;
+    border-left: 5px solid #FFAB40;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(92, 64, 51, 0.05);
+}
+
+.quote-text {
+    font-family: serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #5C4033;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.quote-source {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #7B5C40;
+    font-style: normal;
+}
+
+.spiritual-note {
+    font-size: 1rem;
+    color: #7B5C40;
+    line-height: 1.6;
+    margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    .welcome-content-grid {
+        grid-template-columns: 1fr;
+    }
+    .welcome-text h2 {
+        text-align: center;
+    }
+    .events-grid, .festivals-grid, .testimonials-grid, .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
